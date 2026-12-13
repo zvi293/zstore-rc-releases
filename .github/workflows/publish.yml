@@ -1,0 +1,26 @@
+# Turns the APK + manifest.json pushed by the private build into a GitHub Release.
+name: publish
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release from manifest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          [ -f manifest.json ] || { echo "no manifest.json, nothing to publish"; exit 0; }
+          TAG=$(jq -r .tag manifest.json)
+          APK=$(jq -r .app.asset manifest.json)
+          VN=$(jq -r .app.versionName manifest.json)
+          VC=$(jq -r .app.versionCode manifest.json)
+          echo "$(jq -r '.app.sha256' manifest.json)  $APK" | sha256sum -c -
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "release $TAG exists"; exit 0; fi
+          jq -r '.changelog.he[]?' manifest.json > notes.txt
+          gh release create "$TAG" "$APK" manifest.json --title "Zstore RC $VN (b$VC)" --notes-file notes.txt --latest
