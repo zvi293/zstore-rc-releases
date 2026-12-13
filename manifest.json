@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "tag": "v0.1.0-b2",
+  "app": {
+    "packageName": "app.zstore.rc",
+    "versionName": "0.1.0",
+    "versionCode": 2,
+    "asset": "ZstoreRC-0.1.0-b2.apk",
+    "sha256": "11c258875d9284f31741b75736b92368b82329f104f68db947975884b9d41ce4",
+    "size": 2698866,
+    "signerSha256": "a26de7dad08b5562cc38b1f99cd929d4936773f52998e65d5731dcd59d83c67a"
+  },
+  "changelog": {
+    "he": [
+      "עדכונים דרך ערוץ שחרור ציבורי, בלי טוקן באפליקציה"
+    ]
+  }
+}
