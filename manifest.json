@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "tag": "v0.1.0-b9",
+  "tag": "v0.1.0-b10",
   "app": {
     "packageName": "app.zstore.rc",
     "versionName": "0.1.0",
-    "versionCode": 9,
-    "asset": "ZstoreRC-0.1.0-b9.apk",
-    "sha256": "b4a4b6baf64fa091df9f88f696374cb7742d26adef3043be30898f4a9e40f217",
-    "size": 3451948,
+    "versionCode": 10,
+    "asset": "ZstoreRC-0.1.0-b10.apk",
+    "sha256": "3e6ad0262cc631368c183d21e42cfed871116e328cc95ec47a866c0cbded0978",
+    "size": 3451952,
     "signerSha256": "a26de7dad08b5562cc38b1f99cd929d4936773f52998e65d5731dcd59d83c67a"
   },
   "changelog": {
     "he": [
-      "STOP בהתראה, מהירות לפי סל\"ד, עצירת טווח, מעקב סוללות, גרף לנסיעה ויומן BLE"
+      "סט סוללות לכל רכב: XRT ו-Kraton, כל אחד עם הזוג שלו"
     ]
   }
 }
