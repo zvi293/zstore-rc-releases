@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "tag": "v0.1.0-b5",
+  "tag": "v0.1.0-b6",
   "app": {
     "packageName": "app.zstore.rc",
     "versionName": "0.1.0",
-    "versionCode": 5,
-    "asset": "ZstoreRC-0.1.0-b5.apk",
-    "sha256": "9ba99fd4577d8b0d8bfcda3b432c6af1dd7a7dc022694d49a774e30ed5cda958",
-    "size": 3118327,
+    "versionCode": 6,
+    "asset": "ZstoreRC-0.1.0-b6.apk",
+    "sha256": "19ea54a1d486ee279999291d20283324ac6a8a5ae74d42f30ca709b3b9cc778d",
+    "size": 3337176,
     "signerSha256": "a26de7dad08b5562cc38b1f99cd929d4936773f52998e65d5731dcd59d83c67a"
   },
   "changelog": {
     "he": [
-      "מצב ילדים בלי קוד הורה: הפעלה וכיבוי בלחיצה, שחרור STOP בהחזקה של 2 שניות"
+      "התראות עדכון כמו ב-Zstore Tube: בדיקה ברקע כל 12 שעות, התראת \"עדכון חדש\", חלון עדכון והתראת \"עודכנה בהצלחה\""
     ]
   }
 }
