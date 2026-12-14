@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "tag": "v0.1.0-b7",
+  "tag": "v0.1.0-b8",
   "app": {
     "packageName": "app.zstore.rc",
     "versionName": "0.1.0",
-    "versionCode": 7,
-    "asset": "ZstoreRC-0.1.0-b7.apk",
-    "sha256": "7886d5ffb1f4f763198b25ecf7efa735e98a506c3c1c489624e552763e23b1de",
-    "size": 3353560,
+    "versionCode": 8,
+    "asset": "ZstoreRC-0.1.0-b8.apk",
+    "sha256": "86683b2890b6b03b7689bb3937cc3a70de1bf475f1156b86cdb0a8599201cd9b",
+    "size": 3353588,
     "signerSha256": "a26de7dad08b5562cc38b1f99cd929d4936773f52998e65d5731dcd59d83c67a"
   },
   "changelog": {
     "he": [
-      "עצירה אוטומטית וצפצוף חוזר במצב קריטי, וכפתור חזרה לברירת המחדל"
+      "אזעקה קריטית חזקה יותר עם רטט אמיתי"
     ]
   }
 }
