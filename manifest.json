@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "tag": "v0.1.0-b4",
+  "tag": "v0.1.0-b5",
   "app": {
     "packageName": "app.zstore.rc",
     "versionName": "0.1.0",
-    "versionCode": 4,
-    "asset": "ZstoreRC-0.1.0-b4.apk",
-    "sha256": "d26faf0184f489a8a7e20aef25c67ef309c9ac9f57954f03057a8f6e22e1e1f2",
-    "size": 3134711,
+    "versionCode": 5,
+    "asset": "ZstoreRC-0.1.0-b5.apk",
+    "sha256": "9ba99fd4577d8b0d8bfcda3b432c6af1dd7a7dc022694d49a774e30ed5cda958",
+    "size": 3118327,
     "signerSha256": "a26de7dad08b5562cc38b1f99cd929d4936773f52998e65d5731dcd59d83c67a"
   },
   "changelog": {
     "he": [
-      "מיזוג העיצוב החדש: רינדורים מ-Blender, אייקון חדש, מסך בית ומחוונים מחודשים"
+      "מצב ילדים בלי קוד הורה: הפעלה וכיבוי בלחיצה, שחרור STOP בהחזקה של 2 שניות"
     ]
   }
 }
