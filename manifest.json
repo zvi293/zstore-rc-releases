@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "tag": "v0.1.0-b3",
+  "tag": "v0.1.0-b4",
   "app": {
     "packageName": "app.zstore.rc",
     "versionName": "0.1.0",
-    "versionCode": 3,
-    "asset": "ZstoreRC-0.1.0-b3.apk",
-    "sha256": "10eb8099fd57cbf6d0d8c9a567cf85991918a350b7103c82c13a5216d3a4ee6d",
-    "size": 2829938,
+    "versionCode": 4,
+    "asset": "ZstoreRC-0.1.0-b4.apk",
+    "sha256": "d26faf0184f489a8a7e20aef25c67ef309c9ac9f57954f03057a8f6e22e1e1f2",
+    "size": 3134711,
     "signerSha256": "a26de7dad08b5562cc38b1f99cd929d4936773f52998e65d5731dcd59d83c67a"
   },
   "changelog": {
     "he": [
-      "בלמים תמיד לפחות 30% ברכבים האמיתיים, נעילת הכפתור בשלט רק במצב ילדים ו-STOP"
+      "מיזוג העיצוב החדש: רינדורים מ-Blender, אייקון חדש, מסך בית ומחוונים מחודשים"
     ]
   }
 }
