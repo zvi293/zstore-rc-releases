@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "tag": "v0.1.0-b2",
+  "tag": "v0.1.0-b3",
   "app": {
     "packageName": "app.zstore.rc",
     "versionName": "0.1.0",
-    "versionCode": 2,
-    "asset": "ZstoreRC-0.1.0-b2.apk",
-    "sha256": "11c258875d9284f31741b75736b92368b82329f104f68db947975884b9d41ce4",
-    "size": 2698866,
+    "versionCode": 3,
+    "asset": "ZstoreRC-0.1.0-b3.apk",
+    "sha256": "10eb8099fd57cbf6d0d8c9a567cf85991918a350b7103c82c13a5216d3a4ee6d",
+    "size": 2829938,
     "signerSha256": "a26de7dad08b5562cc38b1f99cd929d4936773f52998e65d5731dcd59d83c67a"
   },
   "changelog": {
     "he": [
-      "עדכונים דרך ערוץ שחרור ציבורי, בלי טוקן באפליקציה"
+      "בלמים תמיד לפחות 30% ברכבים האמיתיים, נעילת הכפתור בשלט רק במצב ילדים ו-STOP"
     ]
   }
 }
